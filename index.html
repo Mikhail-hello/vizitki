@@ -4,41 +4,45 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <style>
+        img{
+            display: none;
+            margin: 0 auto;
+        }
+    </style>
+</head>
 <body>
-    <div class="cantainer">
-    <h1 class="dysplay-3 text-center">Калькулятор визиток</h1>
-    <div class="row">
-        <div class="col-12 col-md-4">
-            <div class="calk shadow-lg p-4">
-                <h3>Рассчет стоимости</h3>
-                <label for="card-quantity">Количество</label>
-                <input type="number" min="30" value="90" step="30" class="form-control" id="card-quantity">
-                <select class="form-control" aria-label="Default select example" id="card paper">
-  <option selected>Тип Бумаги</option>
-  <option value="1">Мелованная</option>
-  <option value="2">Повышенной белезны</option>
-  <option value="3">Лён</option>
-</select>
-<label for="card-color">Цветность</label>
-   <select class="form-control" aria-label="Default select example" id="card-color">
-  <option selected>Цветность</option>
-  <option value="1">Ч/Б с одной стороны</option>
-  <option value="2">Ч/Б с двух сторон</option>
-  <option value="3">Цветная с одной стороны</option>
-<option value="2">Цветная с одной стороны с обратной - Ч/Б </option>
-<option value="2">Цветная с двух сторон</option>
-</select>
-<h4>Стоимость тиража </h4>
-<p class="dysplay-4"><span id="final_price">0</span> Руб</p>
+    <div class="container">
+        <h1 class="display-3 text-center">
+            Калькулятор визиток
+        </h1>
+        <div class="row">
+            <div class="col-12 col-md-5">
+                <div class="calk shadow-lg p-4 mt-5">
+                    <h3>Расчет стоимости</h3>
+                    <label for="card-quantity">Количество</label>
+                    <input type="number" min="30" value="90" step="30" class="form-control" id="card-quantity">
+                    <label for="card-paper">Бумага</label>
+                    <select class="form-control" id="card-paper"></select>
+                    <label for="card-color">Цветность</label>
+                    <select class="form-control" id="card-color"></select>
+                    <h4>Стоимость тиража</h4>
+                    <p class="display-4"><span id="final_price">0</span> Руб.</p>
+                </div>
             </div>
-        <div class="col-12 col-md-8">
-            <div class="text-center mt-5 d-none">
-
+            <div class="col-12 col-md-7">
+                <div class="text-center mt-5">
+                    <img src="img/1_0.png" id="card_1_0">
+                    <img src="img/1_1.png" id="card_1_1">
+                    <img src="img/4_0.png" id="card_4_0">
+                    <img src="img/4_1.png" id="card_4_1">
+                    <img src="img/4_4.png" id="card_4_4">
+                </div>
             </div>
         </div>
     </div>
-    </div>
-    <script src="main.js"></script>
+
+  <script src="main.js"></script>
 </body>
 </html>
